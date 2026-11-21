@@ -1,5 +1,7 @@
 # Hanzo CDN Assets
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/cdn&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/cdn&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/cdn&ref=main&action=deploy)
+
 Static assets served via Cloudflare Workers + R2 at `cdn.hanzo.ai`.
 
 ## Structure
